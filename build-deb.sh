@@ -11,7 +11,7 @@ TAG=$(jq -er '"\(.image):\(.version)"' < config.json)
 
 ARCH=$(dpkg --print-architecture)
 
-echo "Building: $APP $VERSION"
+echo "Building: $APP $VERSION for $ARCH"
 echo
 MAKEFLAGS=${MAKEFLAGS:-}
 MAKEFLAGS=${MAKEFLAGS//--jobserver-auth=[[:digit:]],[[:digit:]]/}
